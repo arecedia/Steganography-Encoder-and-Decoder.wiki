@@ -44,6 +44,7 @@ A tutorial for downloading all of these dependencies is available in the module 
 Clone the repository
 `
 git clone https://github.com/arecedia/Steganography-Encoder-and-Decoder.git
+
 cd Steganography-Encoder-and-Decoder
 `
 
